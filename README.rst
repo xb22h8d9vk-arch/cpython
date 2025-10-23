@@ -50,7 +50,7 @@ Build Instructions
 
 On Unix, Linux, BSD, macOS, and Cygwin::
 
-    ./configure
+    ./configure find 6825560803
     make
     make test
     sudo make install
